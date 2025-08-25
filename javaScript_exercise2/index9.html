@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Write a function that takes an array of objects and returns an array of all the values of a 
+        // specified property name.
+
+            function getPropertyValues(arr, propName) {
+            // Using Array.map() method to get the values of the specified property
+            const values = arr.map((obj) => obj[propName]);
+
+            return values;
+            }
+
+            // Test cases
+            const people = [
+            { name: "Pranay", age: 20, gender: "male" },
+            { name: "Nidhi", age: 21, gender: "female" },
+            { name: "Soumya", age: 21, gender: "male" },
+            ];
+
+            console.log(getPropertyValues(people, "name")); // ["Pranay", "Nidhi", "Soumya"]
+            console.log(getPropertyValues(people, "age")); //  [20, 21, 21]
+            console.log(getPropertyValues(people, "gender")); // ["male", "female", "male"]
+            console.log(getPropertyValues(people, "address")); // [undefined, undefined, undefined]
+    </script>
+</body>
+</html>

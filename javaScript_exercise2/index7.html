@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Write a function that takes an array of strings as an argument
+        // and returns a new array with only the strings that have a length greater than 5.
+
+        function arrayOfString(arr1){
+            let newArray =[];
+            let j= 0;
+            for(let i = 0;i<arr1.length;i++){
+                if(arr1[i].length>5){
+                     
+                    // newArray[j]=arr1[i];
+                    // j++;
+                    newArray.push(arr1[i]);
+                }
+            }
+            return newArray;
+        }
+        const arr1 = ['rahul1','abc','kumar2','rohit4','434'];
+        console.log(arrayOfString(arr1));
+        const arr2 = ['rahul','abc','kumar','rohit','434'];
+        console.log(arrayOfString(arr2));
+    </script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="showData"></div>
+
+    <form action="" name="myForm" onsubmit="return validate()">
+        <label for="name">Name:</label>
+        <input type="text" name="fname"><br>
+
+        <label for="name">Name:</label>
+        <input type="text" name="lname"><br>
+        <button>Submit</button>
+    </form>
+    <script>
+//       function myFunction() {
+//         let d = new Date();
+//         document.getElementById("showData").innerHTML=
+//         d.getHours() + ":" +
+//         d.getMinutes() + ":" +
+//         d.getSeconds();
+// }
+// setInterval(myFunction,1000);
+
+function validate(){
+    let fname = document.forms['myForm']['fname'].value;
+    let lname = document.forms['myForm']['lname'].value;
+    if(fname=="" ||  lname=="" ){
+        alert('Please Fill data');
+        return false;
+        
+    }
+    else{
+        return true;
+    }
+}
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Write a function that takes two arras of integers as arguments and returns an array of the common elements in both arrays, without any duplicates. The returned array should be sorted in ascending order.
+
+        // var arr1=[1,2,4,5,7,8,9];
+        // var arr2 = [3,4,1,6,4,7];
+        // arr1.forEach(function(arr1value){
+             
+        //     check(arr1value);
+        // });
+
+        // arr2.forEach(function(arr2value){
+             
+        //     check(arr2value);
+        // });
+        // var resultarray =[];
+        // function check(arr1value,arr2value){
+        //     if(arr1value ==arr2value){
+        //         resultarray.push(arr1value);
+        //         console.log(resultarray);
+        //     }
+            
+
+        // }
+        
+
+        function findCommonElements(arr1, arr2) {
+  // Create an empty array to hold the common elements
+  let commonElements = [];
+
+  // Loop through each element in arr1
+  for (let i = 0; i < arr1.length; i++) {
+    // Check if the current element is in arr2
+    if (arr2.includes(arr1[i])) {
+      // If the element is in arr2 and not already in commonElements array, add it
+      if (!commonElements.includes(arr1[i])) {
+        commonElements.push(arr1[i]);
+      }
+    }
+  }
+
+  // Sort the commonElements array in ascending order
+  commonElements.sort((a, b) => a - b);
+
+  // Return the commonElements array
+  return commonElements;
+}
+
+// Example usage
+const arr1 = [1, 2, 3, 4, 5];
+const arr2 = [3, 4, 5, 6, 7];
+const commonElements = findCommonElements(arr1, arr2);
+console.log(commonElements); // Outputs: [3, 4, 5]
+    </script>
+</body>
+</html>

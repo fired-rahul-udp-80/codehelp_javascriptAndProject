@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .modal{
+            scale:0;
+        }
+        .active{
+            scale:1;
+        }
+        .overlayactive{
+            opacity:1;
+            pointer-events:initial;
+        }
+    </style>
+
+
+</head>
+<body>
+    <div class="w-[100vw] h-[100vh] flex justify-center items-center relative">
+        <div class="absolute top-[10%] left-[30%] w-[200px] h-[200px] bg-red-300 rounded-full shadow-lg shadow-red-700 opacity-50"></div>
+        <div class="absolute left-[55%] top-[60%] w-[200px] h-[200px] bg-red-300 rounded-full shadow-lg shadow-red-700 opacity-50"></div>
+        <!-- -------unwrap class---------- -->
+        <div class="w-[300px] h-[400px] bg-black rounded-lg flex flex-col items-center justify-center space-y-6">
+            <img src="https://img.freepik.com/free-photo/portrait-white-man-isolated_53876-40306.jpg?size=626&ext=jpg&ga=GA1.1.863191736.1675913407&semt=ais" alt=""
+            loading="lazy" class="rounded-full w-[100px] h-[100px]">
+            <div>
+                <p class="text-white font-mono text-[21px]">Rahul Kumar</p>
+            </div>
+            <div>
+                <p class="text-white text-[22px]">Founder, Coding Hole</p>
+            </div>
+            <div class="flex gap-x-3">
+                <button onclick="openModal()" class="text-white border p-2 px-3 rounded hover:bg-white hover:text-black transition-all duration-200">Share My Profile</button>
+                <button class="text-white border p-2 px-3 rounded hover:bg-white hover:text-black transition-all duration-200">Follow me</button>
+            </div>
+        </div>
+    </div>
+
+    <div  class="modal fixed top-[50%] left-[50%] -translate-x-2/4 z-index-1 -translate-y-2/4 transition-all duration-300 w-[300px] h-[200px] bg-black p-2 space-y-6 rounded">
+        <div class="flex justify-between items-center border-b pb-2">
+            <div class="text-white text-[22px]">Share my profile</div>
+            <i class="fa-sharp fa-solid fa-xmark text-white text-[22px]" onclick="closeModal()"></i>
+        </div>
+        <p class="text-white">Share this via</p>
+        <ul class="text-white text-[35px] flex justify-evenly">
+            <li><a href="" class="text-orange-400 "><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="" class="text-blue-600"><i class="fa-brands fa-facebook"></i></a></li>
+            <li><a href="" class="text-red-900"><i class="fa-brands fa-twitter"></i></a></li>
+            <li><a href="" class="text-green-800"><i class="fa-brands fa-linkedin-in"></i></a></li>
+        </ul>
+    </div>
+    <!-- ------ close------ -->
+    <div class="overlay fixed bg-red-900 top-0 left-0 right-0 bottom-0 opacity-0 pointer-events-none transition-all duration-300" onclick="closeModal()"></div>
+
+    <script>
+        const modal = document.querySelector(".modal");
+        const overlay = document.querySelector(".overlay");
+
+        const openModal = ()=>{
+            console.log("modal is open");
+            modal.classList.add("active");
+            overlay.classList.add("overlayactive");
+        };
+
+        const closeModal = ()=>{
+            console.log("modal is open");
+            modal.classList.remove("active");
+            overlay.classList.remove("overlayactive");
+        };
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</body>
+</html>

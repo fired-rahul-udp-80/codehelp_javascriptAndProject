@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Write a function called 'createCounter' that returns a function. The returned 
+        // function should increment a counter variable each time it is called and return the current count.
+        var count = 0;
+        function createCounter(){
+            count++;
+            return count;
+        }
+       var result = createCounter();
+       console.log(result);
+       var result = createCounter();
+       console.log(result);
+       var result = createCounter();
+       console.log(result);
+    </script>
+</body>
+</html>

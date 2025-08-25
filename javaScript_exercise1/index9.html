@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Write a program that takes a string and prints out the number of vowels in the string.
+        
+        function checkVowel(value){
+            count = 0;
+           let strin = value.split("");
+        
+            strin.forEach(function(str){
+                if(str=='a'||str=='e'||str=='i'||str=='o'||str=='u'){
+                    count++;
+                }
+            });
+             
+        }
+        checkVowel("rahul");
+        console.log(count);
+        checkVowel("rameshkumarsinha");
+        console.log(count);
+       
+    </script>
+</body>
+</html>
